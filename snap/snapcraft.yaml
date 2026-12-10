@@ -1,7 +1,7 @@
 name: texturecraft
 title: TextureCraft
 base: core26
-version: '0.7.2'
+version: '0.7.3'
 summary: 3D texture painter for PBR materials
 description: |
   TextureCraft is an open-source, native 3D texture painter for PBR textures on meshes.
